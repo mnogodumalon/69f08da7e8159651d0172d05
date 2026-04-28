@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "stammdaten",
+      "app_id": "69f08d90baa2c0231075b37a",
+      "path": "/rest/apps/69f08d90baa2c0231075b37a/records",
+      "allowed_fields": [
+        "kunden_csv",
+        "ansprechpartner_csv",
+        "artikel_csv",
+        "bezeichnung",
+        "stand_datum",
+        "bemerkung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Stammdaten — Formular"
+    },
+    {
+      "entity": "angebote",
+      "app_id": "69f08d9483ddc35b8f2228a1",
+      "path": "/rest/apps/69f08d9483ddc35b8f2228a1/records",
+      "allowed_fields": [
+        "vorgangsnummer",
+        "anfrage_datum",
+        "kunde_bezeichnung",
+        "kunde_kd_id",
+        "ansprechpartner_nachname",
+        "ansprechpartner_vorname",
+        "ansprechpartner_kv_id",
+        "ergebnis_json",
+        "notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Angebote — Formular"
+    }
+  ]
+}

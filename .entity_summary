@@ -1,0 +1,3 @@
+- Stammdaten (stammdaten): kunden_csv[string/textarea], ansprechpartner_csv[string/textarea], artikel_csv[string/textarea], bezeichnung[string/text], stand_datum[date/date], bemerkung[string/textarea]
+- Angebote (angebote): anfrage_pdf[file], stammdaten_ref[applookup/select], vorgangsnummer[string/text], anfrage_datum[date/date], kunde_bezeichnung[string/text], kunde_kd_id[string/text], ansprechpartner_nachname[string/text], ansprechpartner_vorname[string/text], ansprechpartner_kv_id[string/text], ergebnis_json[string/textarea], notizen[string/textarea]
+  → stammdaten_ref links to app_id 69f08d90baa2c0231075b37a
